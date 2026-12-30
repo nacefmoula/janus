@@ -7,7 +7,7 @@
 # place : une migration ne fait qu'ajouter, la version précédente sait donc lire la base (docs/CI_CD.md).
 set -euo pipefail
 
-readonly REPOSITORY=nacefmoula/janus-rfid-platform
+readonly REPOSITORY=nacefmoula/janus
 readonly IMAGES=(janus-api janus-web)
 
 fail() { echo "Arrêt : $*" >&2; exit 1; }

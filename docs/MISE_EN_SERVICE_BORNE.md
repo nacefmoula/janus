@@ -71,7 +71,7 @@ Il faut Linux avec systemd, en `x64` ou `arm64`, un disque qui garde ses donnée
 **L'archive.** Une version publiée se vérifie d'abord :
 
 ```bash
-gh attestation verify janus-terminal-1.4.0-linux-x64.tar.gz --repo nacefmoula/janus-rfid-platform
+gh attestation verify janus-terminal-1.4.0-linux-x64.tar.gz --repo nacefmoula/janus
 ```
 
 Sans version publiée, préparez-la sur votre poste (SDK .NET 10) : `scripts/ci/package-terminal.sh 0.0.0 linux-x64 /tmp/borne`. La CI n'exécute que l'archive `x64` ; l'archive `arm64` est construite, mais pas encore essayée.

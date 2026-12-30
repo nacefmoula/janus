@@ -2,7 +2,7 @@
 
 ## Signaler une faille
 
-Utilisez **[Report a vulnerability](https://github.com/nacefmoula/janus-rfid-platform/security/advisories/new)** : le message reste privé jusqu'à la correction. N'ouvrez pas de ticket public et ne testez que votre propre installation.
+Utilisez **[Report a vulnerability](https://github.com/nacefmoula/janus/security/advisories/new)** : le message reste privé jusqu'à la correction. N'ouvrez pas de ticket public et ne testez que votre propre installation.
 
 Indiquez la version, ce que vous avez fait et ce que vous avez obtenu. Première réponse sous sept jours.
 
