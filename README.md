@@ -4,6 +4,10 @@ Plateforme de billettique pour un réseau de transport : cartes sans contact, ab
 
 Projet de fin d'études, ESPRIT.
 
+![Les deux applications : une carte en règle, une carte bloquée hors réseau, la carte du voyageur, les lignes de Tunis, et la version en arabe](docs/images/telephones.webp)
+
+*In English: Janus is a ticketing platform for public transport, built for Greater Tunis. It sells passes, checks cards without a network connection and keeps the accounts. You can [play the inspector on my site](https://nacefmoula.github.io/#janus).*
+
 > **Le matériel est simulé.** La carte (DESFire EV3), le module de sécurité (SAM) et le poste de guichet sont des programmes ; un lecteur PC/SC peut déjà être branché, mais n'a été essayé qu'avec un lecteur virtuel. La base, l'API, le site, les certificats, les signatures et la comptabilité sont réels. Les montants, clients et passages de démonstration sont fictifs ; les lignes et les arrêts viennent d'OpenStreetMap.
 
 ## Démarrer
